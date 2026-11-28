@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 500" role="img" aria-labelledby="title desc">
+  <title id="title">Mặt đứng giản lược tháp đôi Petronas</title><desc id="desc">Hai tháp bằng nhau với các tầng thu giật, đỉnh nhọn và cầu hai tầng. Đường đo ghi 452 m. Sơ đồ không theo tỉ lệ kỹ thuật.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#d7dabe" stroke-opacity=".18" stroke-width=".75"/></pattern>
+    <pattern id="floors" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h8m-4 0v6" fill="none" stroke="#ecdfc4" stroke-opacity=".65" stroke-width=".54"/></pattern>
+    <path id="outline" d="M-56 439v-23h7V238h4v-47h4v-38h6v-33h6V96h7V79h6V64h6V51h6v-9h3V20h2v22h3v9h6v13h6v15h6v17h7v24h6v33h6v38h4v47h4v178h7v23Z"/>
+    <g id="tower">
+      <use href="#outline" fill="#2e4560" stroke="#f2ddba" stroke-width="1.7"/>
+      <use href="#outline" fill="url(#floors)"/>
+      <path d="M-44 439V238m8 201V153m9 286V120m8 319V79m9 360V51M0 439V20m10 419V51m9 388V79m8 360V120m9 319V153m8 286V238" fill="none" stroke="#ecdfc4" stroke-opacity=".64" stroke-width=".82"/>
+      <path d="M-54 416H54m-50-9h43m-94 0h43m-45-44h98m-98-63h98m-98-62h98m-94-47h90m-86-38h82m-76-33h70m-64-24h58m-51-17h44M-16 64h32M-10 51h20" fill="none" stroke="#f2ddba" stroke-opacity=".91" stroke-width="1.28"/>
+      <path d="M-30 316v116m60-116v116m-16-221v221m-28-221v221" fill="none" stroke="#f2ddba" stroke-opacity=".68" stroke-width="1.35"/>
+    </g>
+  </defs>
+  <path d="M0 0h510v500H0z" fill="url(#grid)"/>
+  <path d="M91 20h317m-72 0v419M159 20v419m-70 0h333M258 12v455" fill="none" stroke="#dbb47b" stroke-opacity=".52" stroke-width=".8" stroke-dasharray="3 6"/>
+  <g transform="translate(169 0)"><use href="#tower"/></g><g transform="translate(339 0)"><use href="#tower"/></g>
+  <path d="m229 337 19-64h13l21 64" fill="none" stroke="#e2b97f" stroke-width="2.7"/>
+  <path d="M215 258h80v15h-80z" fill="#263b53" stroke="#f2ddba" stroke-width="1.6"/>
+  <path d="M215 265h80m-70-6v13m10-13v13m10-13v13m10-13v13m10-13v13m10-13v13m10-13v13" stroke="#e7bf88" stroke-width=".9"/>
+  <path d="M102 439h322m-315 9h299m-284 8h262" fill="none" stroke="#e7bf88" stroke-width=".78"/>
+  <g fill="none" stroke="#e7bf88" stroke-width="1"><path d="M95 20H74v419h21M69 25l10-10m-10 429 10-10M255 241v18"/><circle cx="255" cy="259" r="2.8" fill="#e7bf88"/></g>
+  <g fill="#f2ddba" font-family="Arial,sans-serif" font-size="12" font-weight="bold">
+    <text x="62" y="226" text-anchor="end" font-size="22">452 m</text>
+    <text x="255" y="217" text-anchor="middle" fill="#e7bf88" font-size="11">SKYBRIDGE</text>
+    <text x="255" y="233" text-anchor="middle" font-weight="normal" font-size="11">Tầng 41–42</text>
+    <text x="169" y="481" text-anchor="middle">THÁP 1</text><text x="339" y="481" text-anchor="middle">THÁP 2</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 200" role="img" aria-labelledby="title desc">
+<title id="title">Ba hình gợi nhắc di sản sống</title><desc id="desc">Khung dệt Songket, động tác múa trên sân khấu Mak Yong và nhạc cụ dây trong Dondang Sayang. Tranh minh họa.</desc>
+<defs>
+<pattern id="thread" width="7" height="12" patternUnits="userSpaceOnUse"><path d="M1 0v12" stroke="#BC955C" stroke-width="1.4"/><path d="M0 4h7m0 4h7" stroke="#F7F4ED" stroke-width=".5" opacity=".6"/></pattern>
+<pattern id="cloth" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="#A52B2B" d="M0 0h24v24H0z"/><path d="m12 2 2 6 8 4-8 4-2 6-2-6-8-4 8-4Z" stroke="#BC955C" stroke-width="1.4" fill="none"/><circle cx="12" cy="12" r="1.4" fill="#F7F4ED"/></pattern>
+</defs>
+<g transform="translate(39 12)" stroke="#142D45" stroke-width="2.4" stroke-linejoin="round">
+<path d="M55 20h149v123H55Z" fill="url(#thread)"/><path d="M51 90q80-4 151-2v66H54Z" fill="url(#cloth)"/>
+<path d="M49 21h161v10H49Zm4 123h152v10H53Zm0-142h9v173h-9Zm147 0h9v173h-9Z" fill="#294A3B"/>
+<path d="M33 176h57m92 0h50" stroke="#BC955C" stroke-width="2"/>
+<path d="M22 116c22-11 67-17 86-7-32 6-65 6-86 7Z" fill="#BC955C"/><path d="M54 114q18-3 39-2" stroke="#F7F4ED" stroke-width="1"/>
+<path d="M37 166c-7-5-13-8-22-4 2-9-5-9-11-3m214 3c11-9 15-9 28-3" stroke="#BC955C" fill="none"/>
+</g>
+<g transform="translate(359 -2)" stroke="#142D45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M142 75c-16 20-29 35-22 62 4 12 17 24 14 35 14 9 53-4 65-13-9-25-20-48-24-74Z" fill="url(#cloth)"/>
+<path d="M143 73c-22 3-47 13-64 13-20-2-35-13-46-25l6-15 8 8c14 18 36 17 52 13l29-13c22-13 34 0 47 4l21-11 20-30 8 3-7 26c-2 10-18 27-31 37l15 38c-32 8-65 7-83-3 5-10 16-19 25-45Z" fill="#294A3B"/>
+<path d="M147 66c18 8 31 10 43-3l7 10c-10 20-43 28-65 20Z" fill="#BC955C"/>
+<path d="M156 57c3 8 6 13 13 14s13-8 17-16l11-21-12-18-33-1-9 22Z" fill="#BC955C"/>
+<path d="M143 38c5-13 9-24 10-29l8 4 9-9 11 5 12-5 8 8 1 16c-14 11-42 7-59 10Z" fill="#A52B2B"/>
+<path d="M156 44c7 0 13 0 17 1m5 1 4 4-4 3m-6 8 7-1" fill="none" stroke-width="1.4"/>
+<path d="m143 171 4 10-14 6 1 7 33-4 4-12 11-8m11-8 11 13 16 3 8 7-37-1-11-12" fill="#142D45"/>
+<path d="M30 61c-9-8-9-14-10-19m9 12c-3-8-4-14-3-20m7 14c0-9 3-12 7-15m179-16 2-10m1 13 7-11m-6 15 11-11" fill="none" stroke="#BC955C"/>
+<path d="M24 188c37-5 61 2 92 0m126 3 55-2" stroke="#BC955C" fill="none"/>
+</g>
+<g transform="translate(742 7) rotate(21 111 95)" stroke="#142D45" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M101 47c-16-7-24 1-29 11-7 14 2 26 1 39-2 17-31 20-29 43 1 26 23 43 67 42 45-1 62-18 62-43-1-23-25-24-27-41-2-16 7-22 3-40-4-13-20-17-30-12l-3-26-2-17-11 1-2 16Z" fill="#A52B2B"/>
+<path d="M85 57c-13 22 4 33 3 43-3 22-31 23-29 43 3 22 24 28 52 28 29 0 47-9 47-31-1-21-24-21-27-40-3-13 13-27 4-40" fill="none" stroke="#BC955C"/>
+<path d="M106 15h8l2 96-15 1Zm-11 122 26 0-5 29h-14Z" fill="#142D45"/>
+<path d="M106 12l1 145m3-145 1 146m2-145 1 144m-17-7 8 4m20-4-7 5" stroke="#F7F4ED" stroke-width=".9"/>
+<path d="M90 111c-7 6-9 15-5 18m46-18c7 6 10 15 6 18M83 108c5 4 7 6 7 8m49-8c-5 4-7 6-7 8" fill="none"/>
+<path d="M113 6h12m-23 9H92m96 12L168 172m23-145-20 146" stroke="#BC955C" fill="none"/>
+</g>
+</svg>

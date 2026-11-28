@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 230" role="img" aria-labelledby="title desc">
+<title id="title">Hương liệu, tơ lụa và đồ gốm</title><desc id="desc">Ba loại hàng hóa được trao đổi tại thương cảng Melaka minh họa bằng nét khắc.</desc>
+<defs>
+<pattern id="cross" width="7" height="7" patternTransform="rotate(28)" patternUnits="userSpaceOnUse"><path d="M0 0v7m3-7v7" stroke="#142D45" stroke-opacity=".27" stroke-width=".7"/></pattern>
+<pattern id="silk" width="16" height="16" patternTransform="rotate(22)" patternUnits="userSpaceOnUse"><path d="m8 2 6 6-6 6-6-6Z" fill="none" stroke="#BC955C" stroke-width="1.5"/><circle cx="8" cy="8" r="1" fill="#F7F4ED"/></pattern>
+<g id="star"><path d="M0-20Q9-20 7-7q12-9 18-2 3 8-13 12 16 6 12 14-5 7-17-7 4 14-4 14-8 2-7-13-8 11-14 7-5-7 7-16-16 0-17-8 1-8 17-3-6-12 1-15 5-2 10 14Z" fill="#A52B2B" stroke="#142D45" stroke-width="1.5"/><circle r="4" fill="#BC955C"/></g>
+<path id="sack" d="M34 67c19 9 40 6 66 2l-8 34c16 16 19 46 47 71 10 9 6 21-7 22-45 4-82 7-122-7-13-4-13-12-5-23 22-29 24-49 43-65Z"/>
+<path id="fold" d="M-4 96c28-15 67-19 127-8 7 1 11 5 11 12l1 45c1 7-6 12-17 12H1c-22 0-27-10-28-30 0-12 8-25 23-31Z"/>
+<path id="porcelain" d="M51 36c7-2 53-2 60 0l-1 17-9 8 1 13c10 12 26 18 39 33 23 24 20 66 7 91-6 10-15 18-30 20H47c-17-3-30-8-36-22-17-38-5-75 11-93 13-15 29-23 37-34V59l-8-7Z"/>
+</defs>
+<path d="M8 208q82 9 175-2m14 0q87 9 180-2m17 2q77 9 182-3" fill="none" stroke="#BC955C" stroke-width="1.2" stroke-dasharray="3 4"/>
+<g transform="translate(31 -6)">
+<use href="#sack" fill="#BC955C" stroke="#142D45" stroke-width="2.4"/><use href="#sack" fill="url(#cross)"/>
+<path d="M33 64c-4-10 8-14 20-16 13-2 57 1 50 17-2 6-11 9-32 10-19 1-36-5-38-11Z" fill="#294A3B" stroke="#142D45" stroke-width="2.6"/>
+<path d="M43 100q25 10 56-1M40 106q26 6 57-2m-26-4C50 113 58 128 40 147m43-40c-1 24 13 43 27 58" fill="none" stroke="#142D45" stroke-width="2" opacity=".7"/>
+<use href="#star" transform="translate(147 178) scale(.83) rotate(15)"/><use href="#star" transform="translate(167 197) scale(.58) rotate(-12)"/><use href="#star" transform="translate(124 198) scale(.42) rotate(45)"/><circle cx="105" cy="192" r="3.5" fill="#142D45"/>
+</g>
+<g transform="translate(251 18)" stroke="#142D45" stroke-width="2.5">
+<use href="#fold" y="30" fill="#294A3B"/><path d="M-25 148c12 13 70 9 155 6m-149 14c35 13 96 2 154 0" opacity=".6" fill="none" stroke="#BC955C"/>
+<use href="#fold" x="19" y="4" fill="#A52B2B"/><use href="#fold" x="19" y="4" fill="url(#silk)"/>
+<path d="M-6 130q56-14 154-13m-155 26q56-12 155-11" fill="none" stroke="#BC955C"/>
+<path d="M21 90c-16-28 1-39 15-46 29-14 93-7 113 6 10 7 6 25-9 30-40 13-75 5-101 11Z" fill="#BC955C"/>
+<path d="M38 85c-6-9-6-21 5-27 19-11 77-11 102 1m-103 6c31-8 69-6 96 0m-92 8c27-4 54-1 82-1" stroke="#F7F4ED" stroke-opacity=".65" stroke-width="1.4" fill="none"/>
+</g>
+<g transform="translate(443 0) scale(.88)">
+<use href="#porcelain" fill="#F7F4ED" stroke="#142D45" stroke-width="2.8"/>
+<path d="M56 49q27 5 53-1m-53 12q24 6 46 0M45 84q35 13 74 1m-84 9q41 13 95 1M17 184q64 19 133 2m-126 13q50 17 119 1" stroke="#142D45" stroke-width="2.8" fill="none"/>
+<path d="M37 169c42-30 66 5 50-53 37 23 42 33 36 59m-88-47c16 15 25 16 37 16m39-14c8-8 15-12 21-12" stroke="#142D45" stroke-width="2.3" fill="none"/>
+<path d="M65 163c7-21-11-31-26-28 8 13 18 27 26 28Zm25-16c12 13 24 5 28-9-13-1-27 1-28 9Zm-5 7c-12 3-14 15-8 22 11-4 15-16 8-22Z" fill="#294A3B"/>
+<path d="M31 118C13 151 22 189 36 198M134 111c17 25 24 49 14 75" stroke="#BC955C" stroke-width="1.4" fill="none" stroke-dasharray="2 4"/>
+<ellipse cx="80" cy="36.8" rx="30" ry="4.3" fill="#BC955C" stroke="#142D45" stroke-width="2"/>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Họa tiết lấy cảm hứng từ dệt Songket</title><desc id="desc">Hoa hình thoi và đường zích zắc mô phỏng nhịp sợi kim tuyến trên vải dệt.</desc>
+<defs>
+<pattern id="stitch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M.8 4.5 4.5.8M4.2 6 6 4.2" stroke="#F7F4ED" stroke-opacity=".66" stroke-width="1.2"/></pattern>
+<g id="spindle"><path d="M0-56 8-44 8-33 19-33 19-23 31-23 31-12 43-12 57 0 43 12 31 12 31 23 19 23 19 33 8 33 8 44 0 56-8 44-8 33-19 33-19 23-31 23-31 12-43 12-57 0-43-12-31-12-31-23-19-23-19-33-8-33-8-44Z" fill="none" stroke="#BC955C" stroke-width="3"/>
+<path d="M0-40 12-22 11-13 22-12 40 0 22 12 11 13 12 22 0 40-12 22-11 13-22 12-40 0-22-12-11-13-12-22Z" fill="#BC955C"/><path d="M0-40 12-22 11-13 22-12 40 0 22 12 11 13 12 22 0 40-12 22-11 13-22 12-40 0-22-12-11-13-12-22Z" fill="url(#stitch)" />
+<path d="M0-15 14 0 0 15-14 0Z" fill="#A52B2B" stroke="#F7F4ED" stroke-width="1.7"/><path d="M0-7 6 0 0 7-6 0Z" fill="#F7F4ED"/>
+<path d="M0-68 3-63 0-58-3-63ZM68 0 63 3 58 0 63-3ZM0 68-3 63 0 58 3 63ZM-68 0-63-3-58 0-63 3Z" fill="#F7F4ED"/>
+</g>
+<pattern id="weave" width="200" height="200" patternUnits="userSpaceOnUse">
+<path d="m0 100 100-100 100 100-100 100Z" stroke="#BC955C" stroke-width="2.2" fill="none" stroke-dasharray="2 3"/><path d="m9 100 91-91 91 91-91 91Z" stroke="#BC955C" stroke-width="1.2" fill="none" opacity=".68"/>
+<use href="#spindle" x="100" y="100"/>
+<path d="m0 18 7-11 11-7M182 0l11 7 7 11m0 164-7 11-11 7M18 200l-11-7-7-11" fill="none" stroke="#F7F4ED" stroke-opacity=".62" stroke-width="2.3"/>
+<path d="m47 47 5 5-5 5-5-5Zm106 0 5 5-5 5-5-5Zm0 106 5-5-5-5-5 5Zm-106 0 5-5-5-5-5 5Z" fill="#BC955C"/>
+</pattern></defs>
+<path fill="url(#weave)" d="M0 0h600v600H0z"/>
+</svg>

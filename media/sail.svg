@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 510" role="img" aria-labelledby="title desc">
+<title id="title">Tàu buồm trên eo biển</title><desc id="desc">Tranh nét minh họa tàu buồm kiểu carrack. Đây là minh họa khái quát, không phải bản vẽ chính xác của Flor de la Mar.</desc>
+<defs><pattern id="etch" width="6" height="6" patternTransform="rotate(23)" patternUnits="userSpaceOnUse"><path d="M0 0v6" stroke="#142D45" stroke-opacity=".48" stroke-width=".72"/></pattern>
+<path id="main" d="M208 88c37 4 88-2 126-17-11 48-7 94 12 137-57 3-114 18-155 33 9-61 26-115 17-153Z"/>
+<path id="fore" d="M103 145c35 6 71 1 105-11-9 36-12 70 0 97-40 10-74 20-108 31 9-40 10-78 3-117Z"/>
+<path id="lateen" d="M335 126c41 11 79 32 117 57-18 2-26 38-23 68-31-19-59-21-111-18 18-33 27-74 17-107Z"/>
+<path id="top" d="M236 41c28 2 57-2 83-11-7 17-6 34 5 47-31 5-64 13-94 16 8-18 10-35 6-52Z"/>
+<path id="hull" d="M35 328c67 8 158 9 216-5 46-10 77-25 102-35l28-49 21 8 11 24 80 1 31-32 16 7-7 42-30 91c-18 34-76 55-127 64-80 14-155 10-219-8-40-11-70-42-90-74Z"/>
+</defs>
+<g fill="none" stroke="#BC955C" stroke-width="1.2" opacity=".78"><path d="M15 429c56-15 77 12 123 9s64-16 111-15 74 14 129 8 89-23 162-5M10 448c55-15 86 13 135 8s59-17 109-15 72 15 129 8 88-20 157-6M22 466c61-8 71 11 113 8s72-17 117-16 81 13 120 9 92-15 156-7M70 484c50 6 88 8 126-2m45-3c43-2 94 13 154 5m30-5q33-7 68-5"/></g>
+<g stroke="#BC955C" stroke-linecap="round" fill="none"><path d="M277 25v308M145 100v227M374 80v245M45 330l221-293m270 211L281 32m236 238L373 87M70 329l78-224m8 221 111-270m131 233L369 99m-22 194L278 39" stroke-width="1.65"/><path d="m145 105 29 3-29 8Zm229-24 31 1-31 9Zm-97-56 40 0-40 10Z" fill="#A52B2B" stroke-width="1"/></g>
+<g stroke="#142D45" stroke-width="3" stroke-linejoin="round">
+<use href="#fore" fill="#DDC9A4"/><use href="#fore" fill="url(#etch)"/><use href="#lateen" fill="#DDC9A4"/><use href="#lateen" fill="url(#etch)"/>
+<use href="#main" fill="#F7F4ED"/><use href="#main" fill="url(#etch)"/><use href="#top" fill="#F7F4ED"/><use href="#top" fill="url(#etch)"/>
+</g>
+<g fill="none" stroke="#BC955C" stroke-width="1.25"><path d="M216 89c12 55 1 95-15 143m37-142c17 43 8 92-3 135m26-140c20 53 15 98 7 130m19-136c6 39 14 88 18 128m8-137c-3 35 2 75 18 133M113 151c6 33 4 74-2 100m23-103c12 43 10 74 5 97m23-103c13 34 7 59 4 95m18-97c0 38 2 63 11 91m159-88c-6 41-14 72-25 86m44-76c-11 29-13 54-17 75m34-66c-7 19-10 49-8 68m29-57c-8 10-10 44-5 60"/></g>
+<g stroke="#BC955C" fill="none" stroke-width="2.4"><path d="M95 148q58 8 115-15M202 88q74-1 136-19m-111-26q44-2 95-14m12 96 120 59"/></g>
+<use href="#hull" fill="#294A3B" stroke="#BC955C" stroke-width="3"/>
+<path d="M62 351c57 13 122 10 194-3 60-11 103-29 139-51 42 2 73 6 111-5l-12 27c-35 12-63 15-99 10-55 25-108 48-193 52-46 3-92 0-130-9Z" fill="#142D45"/>
+<path d="M74 374c57 14 111 13 177 3 65-10 114-30 145-46q51 6 98-12m-408 70c53 16 118 16 171 6 48-9 105-26 153-49 22 1 52-1 77-12m-386 75c67 21 126 17 193 1 42-10 81-25 118-39 20 0 43-4 66-11" fill="none" stroke="#BC955C" stroke-width="2"/>
+<path d="M385 275l9-23 14 31m109-28-11 26m-88 4 88-4" fill="none" stroke="#BC955C" stroke-width="2.5"/>
+<g fill="#F7F4ED"><path d="m135 367 8 1 3 10-9-1Zm25 3 9 0 2 10-8 0Zm30 0h8l1 10h-8Zm29-3 8-1 1 10-8 1Zm28-5 8-2 1 10-8 2Zm29-8 8-2 1 10-8 2Zm27-10 8-3 1 10-8 3Zm26-11 8-4 1 10-8 4Zm79-36h8v10h-8Zm20 2h8v10h-8Zm19 0h8v9h-8Zm20-2 8-1v9l-8 1Z"/></g>
+</svg>

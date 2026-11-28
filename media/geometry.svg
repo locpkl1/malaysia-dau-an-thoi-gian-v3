@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 138" role="img" aria-labelledby="title">
+  <title id="title">Từ hai hình vuông đồng tâm đến ngôi sao tám cánh</title>
+  <defs><pattern id="hatch" width="5" height="5" patternTransform="rotate(35)" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="#9f392b" stroke-opacity=".42" stroke-width="1"/></pattern></defs>
+  <g fill="none" stroke="#8f7656" stroke-width=".7" stroke-dasharray="3 4"><path d="M98 7v124M35 69h126M300 7v124m-63-62h126"/></g>
+  <rect x="56" y="27" width="84" height="84" fill="#172d49" fill-opacity=".06" stroke="#172d49" stroke-width="1.7"/>
+  <rect x="56" y="27" width="84" height="84" transform="rotate(45 98 69)" fill="#9f392b" fill-opacity=".09" stroke="#9f392b" stroke-width="1.7"/>
+  <path d="m179 69 41 0m-8-6 8 6-8 6" fill="none" stroke="#9f392b" stroke-width="1.7"/>
+  <path d="m300 9.6 17.4 17.4H342v24.6L359.4 69 342 86.4V111h-24.6L300 128.4 282.6 111H258V86.4L240.6 69 258 51.6V27h24.6Z" fill="url(#hatch)" stroke="#172d49" stroke-width="1.9"/>
+  <circle cx="300" cy="69" r="16" fill="#f2e6d2" stroke="#172d49" stroke-width="1" stroke-dasharray="3 2"/>
+  <circle cx="98" cy="69" r="2.6" fill="#172d49"/><circle cx="300" cy="69" r="2.6" fill="#172d49"/>
+</svg>

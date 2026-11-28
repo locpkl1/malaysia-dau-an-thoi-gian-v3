@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 440" role="img" aria-labelledby="title desc">
+<title id="title">Từ nguyên liệu đến sản xuất và dịch vụ</title><desc id="desc">Sơ đồ đi lên từ cao su và thiếc đến công nghiệp sản xuất rồi đến đô thị và dịch vụ.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(23)"><path d="M0 0v6" stroke="#F7F4ED" stroke-opacity=".48" stroke-width="1"/></pattern><marker id="arrow" markerWidth="8" markerHeight="8" refX="5.2" refY="3.6" orient="auto"><path d="m0 0 7 3.6L0 7Z" fill="#A52B2B"/></marker></defs>
+<path d="M20 386c132-32 146-119 210-171 61-50 120-53 178-158" fill="none" stroke="#A52B2B" stroke-width="2.3" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<path d="M38 384h148m-104-116h158m-63-137h218" fill="none" stroke="#BC955C" stroke-width="1"/>
+<g transform="translate(42 278)" stroke="#142D45" stroke-width="2" stroke-linejoin="round">
+<path d="M56 84c3-29 2-56 0-79h9c4 28 3 52 9 79Z" fill="#BC955C"/>
+<path d="M57 35C39 16 16 23 13 43c15 9 29 9 44-8Zm6-15C44 8 42-4 54-12c18 2 23 21 9 32Zm6 14c9-21 22-27 40-15-4 20-26 26-40 15Z" fill="#294A3B"/>
+<path d="M50 55q10 5 18 1m-15 9q9 2 16 0" stroke="#F7F4ED" fill="none"/>
+<path d="m90 93 15-35 34 5 12 21-20 14Zm-69 6-9-25 24-8 15 26Z" fill="#142D45"/>
+<path d="m90 93 15-35 34 5 12 21-20 14Zm-69 6-9-25 24-8 15 26Z" fill="url(#hatch)"/>
+</g>
+<g transform="translate(89 151)" stroke="#142D45" stroke-width="2">
+<path d="M15 110V67l30-22 2 23 32-23 3 23 32-23 3 23h28v42Z" fill="#A52B2B"/>
+<path d="M117 66l4-51h15l3 52" fill="#BC955C"/>
+<path d="M31 79h18v17H31Zm30 0h18v17H61Zm30 0h18v17H91Zm29 0h14v17h-14Z" fill="#F7F4ED"/>
+<path d="M16 105h130M123 25h14" stroke="#BC955C" fill="none"/>
+<path d="M127 13c-15-12 18-18 3-29-6-5-13-1-17 2m18 15c12 2 16-8 14-12" fill="none" stroke="#BC955C"/>
+</g>
+<g transform="translate(196 21)" stroke="#142D45" stroke-width="2" stroke-linejoin="round">
+<path d="M9 103V58l22-4 16 7v42Zm41 0V31l29-7v79Zm33 0V20l12-8 14 9v82Zm36 0V41l28-9v71Zm33 0V54h29v49Z" fill="#294A3B"/>
+<path d="M95 10V1m-18 54h39" stroke="#A52B2B" stroke-width="2.2"/>
+<path d="M20 68v26m12-30v31m27-56v55m9-58v58m23-69v70m9-72v72m28-48v46m9-50v50m25-32v32m9-32v32" stroke="#F7F4ED" stroke-width=".9"/>
+</g>
+</svg>

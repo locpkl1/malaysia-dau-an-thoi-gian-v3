@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Họa tiết thực vật lấy cảm hứng từ Batik</title><desc id="desc">Cành hoa, lá và chấm nhỏ theo nhịp cản sáp, vẽ mới cho tạp chí.</desc>
+<defs>
+<g id="petal"><path d="M0 0C-16-32-37-50-27-74c4-11 13-16 25-12 20-7 35 1 35 17C34-49 8-17 0 0Z" fill="#A52B2B" stroke="#F7F4ED" stroke-width="2.3"/><path d="M0-8c-3-22-12-43-18-53m18 53C5-33 16-49 21-61M0-9C2-31 0-47-1-72" fill="none" stroke="#F7F4ED" stroke-opacity=".7" stroke-width="1.45" stroke-dasharray="2.5 3.5"/></g>
+<g id="flower"><use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="11" fill="#BC955C" stroke="#F7F4ED" stroke-width="2"/><circle r="5.8" fill="#142D45" stroke="#F7F4ED" stroke-width="1" stroke-dasharray="1 1.5"/></g>
+<g id="leaf"><path d="M0 0C-24-20-44-48-25-62-11-75 14-68 26-93 29-59 29-20 0 0Z" fill="#294A3B" stroke="#F7F4ED" stroke-width="2.4"/><path d="M0 0c5-26 5-40 17-65M3-20l-22-24m25 11 12-13M8-42l-17-13" stroke="#F7F4ED" stroke-opacity=".76" stroke-dasharray="2 3" stroke-width="1.7" fill="none"/></g>
+<pattern id="tile" width="300" height="300" patternUnits="userSpaceOnUse">
+<path d="M-10 233c70 5 92-40 116-83 29-53 72-74 98-13 15 36 54 44 105 11M-5 66c50 17 81 10 113-20 35-33 91-41 128-2m-40 260c-6-41 23-65 54-67 21-1 35 8 60 28" fill="none" stroke="#BC955C" stroke-width="3.2"/>
+<use href="#flower" x="106" y="151" transform="translate(21 24) scale(.8)"/><use href="#flower" transform="translate(251 235) scale(.5) rotate(17)"/>
+<use href="#leaf" transform="translate(173 89) scale(.69) rotate(4)"/><use href="#leaf" transform="translate(53 219) scale(.64) rotate(220)"/><use href="#leaf" transform="translate(242 168) scale(.58) rotate(70)"/><use href="#leaf" transform="translate(72 53) scale(.57) rotate(230)"/><use href="#leaf" transform="translate(206 266) scale(.51) rotate(-70)"/>
+<path d="M18 112c11 10 24 4 31-6m102 112c10-13 18-12 30-10m59-101c12-12 24-11 36-8m-128-55c4-11 15-15 21-14" stroke="#BC955C" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-dasharray="1 7"/></pattern>
+</defs><path fill="url(#tile)" d="M0 0h600v600H0z"/>
+</svg>
