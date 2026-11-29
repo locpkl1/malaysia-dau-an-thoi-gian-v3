@@ -106,7 +106,10 @@ const views = {
   },
 
   async read() {
-    const { default: searchText } = await import('./edition-search.js');
+    const [{ default: searchText }, { turnPaper }] = await Promise.all([
+      import('./edition-search.js'),
+      import('./reader-turn.js')
+    ]);
     main.innerHTML = chapter('Ấn bản V5.3 · 22 trang', 'Đọc tạp chí',
       'Từ bìa đến lời kết. Chọn một trang, phóng to hoặc chuyển sang khu trưng bày tương ứng.') + `
     <div class="container reader">
@@ -116,6 +119,7 @@ const views = {
       </aside>
       <section aria-label="Trang tạp chí">
         <div class="reader-controls"><button id="previous-page" type="button">← Trước</button><span id="page-range" aria-live="polite"></span><button id="next-page" type="button">Sau →</button><label class="single-toggle"><input type="checkbox" id="one-page"> Một trang</label></div>
+        <p class="caption reader-gesture">Vuốt ngang để lật trang. Chạm vào trang để phóng to.</p>
         <div id="sheets" class="sheets"></div>
       </section>
     </div>`;
@@ -133,6 +137,27 @@ const views = {
     };
     let selected = fromUrl();
     let spread = [];
+    let touch;
+    let handledTouch = false;
+    const pathFor = number => `edition/pages/${pageNumber(number)}.webp`;
+    const bookMode = () => large.matches && !one.checked;
+    const spreadFor = number => {
+      if (bookMode() && number > 1 && number < pages.length) {
+        const start = number - (number % 2);
+        return pages.slice(start - 1, start + 1);
+      }
+      return pages.slice(number - 1, number);
+    };
+    function warmNextSpread() {
+      const connection = navigator.connection;
+      const nextNumber = spread.at(-1).number + 1;
+      if (nextNumber > pages.length || connection?.saveData || connection?.effectiveType?.includes('2g')) return;
+      for (const { number } of spreadFor(nextNumber)) {
+        const image = new Image();
+        image.fetchPriority = 'low';
+        image.src = pathFor(number);
+      }
+    }
     const searchable = pages.map(p => normalize(`${p.name} ${p.summary} ${pageNumber(p.number)} ${searchText[p.number - 1]}`));
     function listPages() {
       const words = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
@@ -141,31 +166,37 @@ const views = {
       contents.innerHTML = found.map(p => `<a href="${read(p.number)}" data-reader-page="${p.number}" ${p.number === selected ? 'aria-current="page"' : ''}><span>${pageNumber(p.number)}</span> ${p.name}</a>`).join('');
     }
     function render() {
-      const double = large.matches && !one.checked && selected !== 1 && selected !== pages.length;
-      const start = double ? selected - selected % 2 : selected;
-      spread = pages.slice(start - 1, double ? start + 1 : start);
-      stage.classList.toggle('double', double);
+      spread = spreadFor(selected);
+      stage.classList.toggle('book', bookMode());
+      stage.classList.toggle('double', spread.length === 2);
+      stage.classList.toggle('front-cover', bookMode() && selected === 1);
       stage.innerHTML = spread.map(p => {
-        const src = `edition/pages/${pageNumber(p.number)}.webp`;
+        const src = pathFor(p.number);
         return `<figure><button class="page-image" type="button" data-zoom-page="${p.number}" aria-label="Phóng to trang ${pageNumber(p.number)}"><img width="950" height="1344" src="${src}" alt="${p.name} – trang ${pageNumber(p.number)}"></button>
           <figcaption><b>${pageNumber(p.number)} · ${p.name}</b><a href="${p.route}">Khám phá trên bảo tàng ↗</a></figcaption></figure>`;
       }).join('');
       main.querySelector('#page-range').textContent = spread.map(p => pageNumber(p.number)).join('–') + ' / 22';
-      previous.disabled = start === 1;
+      previous.disabled = spread[0].number === 1;
       next.disabled = spread.at(-1).number === pages.length;
       for (const a of contents.querySelectorAll('a')) {
         if (+a.dataset.readerPage === selected) a.setAttribute('aria-current', 'page');
         else a.removeAttribute('aria-current');
       }
+      warmNextSpread();
     }
-    function turn(number) {
+    function turn(number, direction) {
       if (number < 1 || number > pages.length || number === selected) return;
+      const focusWasOnPage = document.activeElement?.matches('.sheets .page-image');
       selected = number;
       history.replaceState(null, '', read(number));
-      render();
+      if (direction) turnPaper(stage, direction, bookMode(), render);
+      else render();
+      if (focusWasOnPage) stage.querySelector(`[data-zoom-page="${selected}"]`)?.focus({ preventScroll:true });
     }
-    previous.addEventListener('click', () => turn(spread[0].number - 1));
-    next.addEventListener('click', () => turn(spread.at(-1).number + 1));
+    const goBack = () => turn(spread[0].number - 1, 'back');
+    const goForward = () => turn(spread.at(-1).number + 1, 'forward');
+    previous.addEventListener('click', goBack);
+    next.addEventListener('click', goForward);
     one.addEventListener('change', render);
     large.addEventListener('change', render);
     query.addEventListener('input', listPages);
@@ -175,16 +206,54 @@ const views = {
       event.preventDefault();
       turn(+link.dataset.readerPage);
     });
-    stage.addEventListener('click', event => {
+    function zoomPage(number) {
+      if (viewer.open) return;
+      const p = pages[number - 1];
+      openImage(pathFor(p.number), p.name, p.name, true);
+    }
+    stage.addEventListener('pointerdown', event => {
+      handledTouch = false;
       const button = event.target.closest('[data-zoom-page]');
-      if (!button) return;
-      const p = pages[+button.dataset.zoomPage - 1];
-      openImage(`edition/pages/${pageNumber(p.number)}.webp`, p.name, p.name, true);
+      touch = event.pointerType === 'touch' && event.isPrimary && button ?
+        { id:event.pointerId, x:event.clientX, y:event.clientY, time:event.timeStamp,
+          number:+button.dataset.zoomPage, moved:false } : undefined;
+    });
+    stage.addEventListener('pointermove', event => {
+      if (touch?.id === event.pointerId && Math.hypot(event.clientX - touch.x, event.clientY - touch.y) > 12) {
+        touch.moved = true;
+      }
+    });
+    stage.addEventListener('pointercancel', () => { touch = undefined; });
+    stage.addEventListener('pointerup', event => {
+      if (!touch || event.pointerId !== touch.id) return;
+      const { x, y, time, moved, number } = touch;
+      touch = undefined;
+      const dx = event.clientX - x;
+      const dy = event.clientY - y;
+      handledTouch = true;
+      if (Math.abs(dx) >= 48 && Math.abs(dx) > 1.4 * Math.abs(dy)) {
+        if (dx < 0) goForward();
+        else goBack();
+      } else if (!moved && Math.hypot(dx, dy) <= 12 && event.timeStamp - time < 500) {
+        zoomPage(number);
+      }
+    });
+    stage.addEventListener('click', event => {
+      if (handledTouch && event.detail !== 0 && event.pointerType !== 'mouse') return;
+      const button = event.target.closest('[data-zoom-page]');
+      if (button) zoomPage(+button.dataset.zoomPage);
     });
     stage.parentElement.addEventListener('keydown', event => {
-      if (viewer.open || event.target.matches('input, select')) return;
-      if (event.key === 'ArrowLeft') turn(spread[0].number - 1);
-      if (event.key === 'ArrowRight') turn(spread.at(-1).number + 1);
+      if (viewer.open || event.defaultPrevented || event.altKey || event.metaKey || event.ctrlKey ||
+          event.target.matches('input, select')) return;
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        goBack();
+      }
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        goForward();
+      }
     });
     listPages();
     render();
